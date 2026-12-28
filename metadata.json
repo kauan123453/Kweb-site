@@ -1,0 +1,6 @@
+{
+  "name": "Kweb",
+  "description": "Sites profissionais, rápidos e sob medida para empresas e comércios locais que transformam visitantes em clientes no WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
