@@ -3,6 +3,7 @@ import type { Lang, TranslationContent } from '../data/translations';
 import { WHATSAPP_NUMBER } from '../data/translations';
 import { legalCopy, type LegalTabId } from '../data/legal';
 import { LanguageToggle } from './LanguageToggle';
+import { KwebLogo } from './KwebLogo';
 
 interface FooterProps {
   lang: Lang;
@@ -41,9 +42,10 @@ export function Footer({
           <div className="lg:col-span-4">
             <a
               href="#topo"
-              className="font-display text-2xl font-bold tracking-tight text-[#F5F5F7] inline-block"
+              aria-label="Kweb"
+              className="inline-flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3BFF7A] rounded-md"
             >
-              Kweb<span className="text-[#3BFF7A]">.</span>
+              <KwebLogo markSize={34} wordmarkClassName="text-2xl" />
             </a>
             <p className="mt-3 text-sm text-[#A1A1AA] max-w-xs leading-relaxed">
               {footer.tagline}

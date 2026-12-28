@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import type { Lang, TranslationContent } from '../data/translations';
 import { LanguageToggle } from './LanguageToggle';
+import { KwebLogo } from './KwebLogo';
 
 interface HeaderProps {
   lang: Lang;
@@ -45,12 +46,13 @@ export function Header({ lang, onLangChange, t }: HeaderProps) {
       }`}
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
-        {/* Zone 1: Clean single-element Brand Wordmark */}
+        {/* Zone 1: Clean Brand Logo */}
         <a
           href="#topo"
-          className="font-display text-xl font-bold tracking-tight text-[#F5F5F7] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3BFF7A] rounded-sm"
+          aria-label="Kweb"
+          className="inline-flex items-center whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3BFF7A] rounded-md"
         >
-          Kweb<span className="text-[#3BFF7A]">.</span>
+          <KwebLogo markSize={30} wordmarkClassName="text-xl" />
         </a>
 
         {/* Zone 2: Primary navigation links */}
