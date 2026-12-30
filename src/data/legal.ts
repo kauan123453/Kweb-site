@@ -74,7 +74,7 @@ export const legalCopy: Record<Lang, LegalBundle> = {
           {
             heading: '1. Objeto e natureza dos serviços',
             paragraphs: [
-              'A Kweb presta serviços digitais sob demanda, incluindo criação de sites profissionais, landing pages, design gráfico, identidade visual, criação de imagens personalizadas, publicidade digital, manutenção e suporte técnico.',
+              'A Kweb presta serviços digitais sob demanda, incluindo criação de sites profissionais, landing pages, identidade visual, criação de imagens personalizadas, manutenção, suporte técnico e soluções sob medida.',
               'Todas as condições comerciais definitivas — como escopo, valor, forma de pagamento, número de revisões e entregáveis — são formalizadas em proposta individual enviada antes do início da execução.',
             ],
           },
@@ -284,7 +284,7 @@ export const legalCopy: Record<Lang, LegalBundle> = {
           {
             heading: '1. Scope of services',
             paragraphs: [
-              'Kweb delivers custom digital services including professional websites, landing pages, graphic design, visual identity, custom image creation, digital ad assets, website maintenance, and technical support.',
+              'Kweb delivers custom digital services including professional websites, landing pages, visual identity, custom image creation, website maintenance, technical support, and custom solutions.',
               'Final commercial terms—scope, pricing, payment schedule, revision rounds, and deliverables—are confirmed in an individual proposal before production begins.',
             ],
           },

@@ -11,10 +11,8 @@ import {
   LayoutTemplate,
   LifeBuoy,
   MapPin,
-  Megaphone,
   MessageCircle,
   Palette,
-  PenTool,
   Scissors,
   ShoppingBag,
   UtensilsCrossed,
@@ -51,9 +49,7 @@ const NICHE_ICONS = [Scissors, UtensilsCrossed, ShoppingBag, Briefcase] as const
 const SERVICE_ICONS = [LayoutTemplate, MessageCircle, Gauge, MapPin] as const;
 const CATALOG_ICONS = [
   Globe,
-  Megaphone,
   ImageIcon,
-  PenTool,
   Palette,
   Wrench,
   LifeBuoy,
@@ -352,14 +348,14 @@ export default function App() {
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 {t.services.catalog.map((service, idx) => {
                   const CatalogIcon = CATALOG_ICONS[idx % CATALOG_ICONS.length];
                   return (
                     <article
                       key={service.id}
                       className={`group rounded-xl bg-[#121216] border border-white/[0.08] p-6 flex flex-col justify-between transition-colors duration-200 hover:border-white/20 reveal reveal-delay-${
-                        idx % 4
+                        idx % 3
                       } ${servicesReveal.visible ? 'is-visible' : ''}`}
                     >
                       <div>

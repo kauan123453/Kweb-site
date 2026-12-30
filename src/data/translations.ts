@@ -11,7 +11,6 @@ export type SiteTypeKey =
   | 'landing_page'
   | 'institutional'
   | 'portfolio_menu'
-  | 'ads_social'
   | 'custom_images'
   | 'brand_design'
   | 'site_support'
@@ -319,25 +318,11 @@ export const translations: Record<Lang, TranslationContent> = {
           siteType: 'institutional',
         },
         {
-          id: 'ads_social',
-          title: 'Publis e publicidade digital',
-          description:
-            'Peças e criativos estratégicos para campanhas no Instagram, Facebook e Google focados em conversão.',
-          siteType: 'ads_social',
-        },
-        {
           id: 'custom_images',
           title: 'Criação de imagens personalizadas',
           description:
             'Imagens sob medida para banners, catálogos, cardápios e divulgação sem depender de fotos genéricas.',
           siteType: 'custom_images',
-        },
-        {
-          id: 'graphic_design',
-          title: 'Design gráfico',
-          description:
-            'Artes para redes sociais, apresentações, materiais promocionais, cartões e cardápios digitais.',
-          siteType: 'brand_design',
         },
         {
           id: 'visual_identity',
@@ -571,9 +556,8 @@ export const translations: Record<Lang, TranslationContent> = {
         { value: 'landing_page', label: 'Landing Page' },
         { value: 'institutional', label: 'Site Institucional' },
         { value: 'portfolio_menu', label: 'Portfólio / Cardápio' },
-        { value: 'ads_social', label: 'Publis e publicidade digital' },
         { value: 'custom_images', label: 'Criação de imagens personalizadas' },
-        { value: 'brand_design', label: 'Design gráfico / Identidade visual' },
+        { value: 'brand_design', label: 'Identidade visual' },
         { value: 'site_support', label: 'Manutenção e suporte de sites' },
         { value: 'custom_solutions', label: 'Soluções personalizadas' },
         { value: 'other', label: 'Outro' },
@@ -757,25 +741,11 @@ export const translations: Record<Lang, TranslationContent> = {
           siteType: 'institutional',
         },
         {
-          id: 'ads_social',
-          title: 'Digital ads & promos',
-          description:
-            'Targeted promotional creatives for Instagram, Facebook, and Google campaigns focused on inquiries.',
-          siteType: 'ads_social',
-        },
-        {
           id: 'custom_images',
           title: 'Custom image creation',
           description:
             'Tailored visuals for hero banners, menus, catalogs, and social launches without stock-photo clichés.',
           siteType: 'custom_images',
-        },
-        {
-          id: 'graphic_design',
-          title: 'Graphic design',
-          description:
-            'Polished assets for social media, pitch decks, digital menus, promos, and print-ready flyers.',
-          siteType: 'brand_design',
         },
         {
           id: 'visual_identity',
@@ -1009,9 +979,8 @@ export const translations: Record<Lang, TranslationContent> = {
         { value: 'landing_page', label: 'Landing Page' },
         { value: 'institutional', label: 'Institutional / Company' },
         { value: 'portfolio_menu', label: 'Portfolio / Menu' },
-        { value: 'ads_social', label: 'Digital ads & promos' },
         { value: 'custom_images', label: 'Custom image creation' },
-        { value: 'brand_design', label: 'Graphic design / Visual identity' },
+        { value: 'brand_design', label: 'Visual identity' },
         { value: 'site_support', label: 'Website maintenance & support' },
         { value: 'custom_solutions', label: 'Custom solutions' },
         { value: 'other', label: 'Other' },
